@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Shazz Laundry Service - Premium laundry care with pickup and delivery. Fresh, clean, and perfectly folded every time.">
+    <title>Shazz Laundry | Premium Laundry Service</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Animated Background -->
+    <div class="bg-effects">
+        <div class="gradient-orb orb-1"></div>
+        <div class="gradient-orb orb-2"></div>
+        <div class="gradient-orb orb-3"></div>
+        <div class="bubble-container" id="bubbles"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">◉</span>
+                <span class="logo-text">SHAZZ LAUNDRY</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#process">How It Works</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#testimonials">Reviews</a></li>
+                <li><a href="#contact" class="nav-cta">Book Now</a></li>
+            </ul>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <div class="hero-badge reveal-up">
+                <span class="pulse-dot"></span>
+                Premium Laundry Care
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line reveal-up" data-delay="1">Fresh Clothes,</span>
+                <span class="title-line gradient-text reveal-up" data-delay="2">Pure Freshness</span>
+            </h1>
+            <p class="hero-subtitle reveal-up" data-delay="3">
+                We pick up, wash, fold, and deliver — so you can focus on what matters.
+                Experience laundry luxury with Shazz.
+            </p>
+            <div class="hero-actions reveal-up" data-delay="4">
+                <a href="#contact" class="btn btn-primary">
+                    <span>Schedule Pickup</span>
+                    <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+                <a href="#process" class="btn btn-ghost">
+                    <span>See How It Works</span>
+                </a>
+            </div>
+            <div class="hero-location reveal-up" data-delay="5">
+                <span class="location-icon">📍</span>
+                <span class="location-text">Located in Machakos</span>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="floating-card card-1 reveal-scale">
+                <div class="card-icon">🧺</div>
+                <span>Pickup Scheduled</span>
+            </div>
+            <div class="floating-card card-2 reveal-scale" data-delay="1">
+                <div class="card-icon">✨</div>
+                <span>Deep Clean</span>
+            </div>
+            <div class="floating-card card-3 reveal-scale" data-delay="2">
+                <div class="card-icon">📦</div>
+                <span>Ready for Delivery</span>
+            </div>
+            <div class="hero-circle"></div>
+            <div class="hero-circle-inner"></div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag reveal-up">Our Services</span>
+                <h2 class="section-title reveal-up" data-delay="1">
+                    Laundry Solutions <span class="gradient-text">Tailored for You</span>
+                </h2>
+                <p class="section-desc reveal-up" data-delay="2">
+                    From everyday wear to delicate fabrics, we handle it all with expert care.
+                </p>
+            </div>
+
+            <div class="services-grid">
+                <article class="service-card reveal-up" data-delay="1">
+                    <div class="service-glow"></div>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 64 64" fill="none">
+                            <circle cx="32" cy="32" r="28" stroke="currentColor" stroke-width="2" />
+                            <circle cx="32" cy="32" r="18" stroke="currentColor" stroke-width="2"
+                                stroke-dasharray="8 4" />
+                            <path d="M32 20v24M20 32h24" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Wash & Fold</h3>
+                    <p class="service-desc">Your everyday laundry, washed, dried, and neatly folded. Ready to wear or
+                        store.</p>
+                    <div class="service-price">
+                        <span class="price-from">From</span>
+                        <span class="price-amount">KES 150</span>
+                        <span class="price-unit">/kg</span>
+                    </div>
+                    <a href="#contact" class="service-link">
+                        Book Service
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </a>
+                </article>
+
+                <article class="service-card featured reveal-up" data-delay="2">
+                    <div class="service-glow"></div>
+                    <div class="featured-badge">Most Popular</div>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 64 64" fill="none">
+                            <path d="M16 16h32v36H16z" stroke="currentColor" stroke-width="2" />
+                            <path d="M24 16V8h16v8" stroke="currentColor" stroke-width="2" />
+                            <path d="M24 32h16M24 40h12" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Dry Cleaning</h3>
+                    <p class="service-desc">Professional care for suits, dresses, and delicate fabrics. Stain removal
+                        included.</p>
+                    <div class="service-price">
+                        <span class="price-from">From</span>
+                        <span class="price-amount">KES 500</span>
+                        <span class="price-unit">/item</span>
+                    </div>
+                    <a href="#contact" class="service-link">
+                        Book Service
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </a>
+                </article>
+
+                <article class="service-card reveal-up" data-delay="3">
+                    <div class="service-glow"></div>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 64 64" fill="none">
+                            <rect x="12" y="20" width="40" height="28" rx="2" stroke="currentColor" stroke-width="2" />
+                            <path d="M12 28h40" stroke="currentColor" stroke-width="2" />
+                            <circle cx="32" cy="38" r="6" stroke="currentColor" stroke-width="2" />
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Bedding & Linens</h3>
+                    <p class="service-desc">Fresh sheets, duvet covers, and towels. Sleep in cloud-like comfort every
+                        night.</p>
+                    <div class="service-price">
+                        <span class="price-from">From</span>
+                        <span class="price-amount">KES 800</span>
+                        <span class="price-unit">/set</span>
+                    </div>
+                    <a href="#contact" class="service-link">
+                        Book Service
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </a>
+                </article>
+
+                <article class="service-card reveal-up" data-delay="4">
+                    <div class="service-glow"></div>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 64 64" fill="none">
+                            <path d="M20 52V20l12-8 12 8v32" stroke="currentColor" stroke-width="2" />
+                            <path d="M28 52V36h8v16" stroke="currentColor" stroke-width="2" />
+                            <circle cx="32" cy="26" r="4" stroke="currentColor" stroke-width="2" />
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Pickup & Delivery</h3>
+                    <p class="service-desc">Free doorstep service. We come to you on your schedule, rain or shine.</p>
+                    <div class="service-price">
+                        <span class="price-amount">FREE</span>
+                        <span class="price-unit">with any order</span>
+                    </div>
+                    <a href="#contact" class="service-link">
+                        Schedule Now
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process" id="process">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag reveal-up">How It Works</span>
+                <h2 class="section-title reveal-up" data-delay="1">
+                    Simple as <span class="gradient-text">1-2-3</span>
+                </h2>
+            </div>
+
+            <div class="process-timeline">
+                <div class="timeline-line"></div>
+
+                <div class="process-step reveal-left" data-delay="1">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <div class="step-icon">📱</div>
+                        <h3>Schedule Pickup</h3>
+                        <p>Book online in seconds. Choose a time that works for you — we're flexible.</p>
+                    </div>
+                </div>
+
+                <div class="process-step reveal-right" data-delay="2">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <div class="step-icon">🚗</div>
+                        <h3>We Collect</h3>
+                        <p>Our driver arrives with a fresh bag. Just hand over your clothes — we'll take care of the
+                            rest.</p>
+                    </div>
+                </div>
+
+                <div class="process-step reveal-left" data-delay="3">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <div class="step-icon">✨</div>
+                        <h3>Expert Cleaning</h3>
+                        <p>Sorted, washed, and treated with eco-friendly products. Every stain gets personal attention.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="process-step reveal-right" data-delay="4">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <div class="step-icon">📦</div>
+                        <h3>Delivered Fresh</h3>
+                        <p>Neatly folded or hung, delivered to your door. Open the bag and enjoy that fresh-laundry
+                            feeling.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag reveal-up">Transparent Pricing</span>
+                <h2 class="section-title reveal-up" data-delay="1">
+                    Plans That <span class="gradient-text">Fit Your Life</span>
+                </h2>
+                <p class="section-desc reveal-up" data-delay="2">
+                    No hidden fees. No surprises. Just clean clothes at fair prices.
+                </p>
+            </div>
+
+            <div class="pricing-grid">
+                <div class="pricing-card reveal-up" data-delay="1">
+                    <div class="pricing-glow"></div>
+                    <div class="pricing-header">
+                        <h3 class="plan-name">Pay As You Go</h3>
+                        <p class="plan-desc">Perfect for occasional laundry needs</p>
+                    </div>
+                    <div class="pricing-amount">
+                        <span class="currency">KES</span>
+                        <span class="amount">150</span>
+                        <span class="period">/kg</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Wash & Fold Service
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Free Pickup & Delivery
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            48-Hour Turnaround
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Eco-Friendly Products
+                        </li>
+                    </ul>
+                    <a href="#contact" class="btn btn-secondary">Get Started</a>
+                </div>
+
+                <div class="pricing-card featured reveal-up" data-delay="2">
+                    <div class="pricing-glow"></div>
+                    <div class="pricing-badge">Best Value</div>
+                    <div class="pricing-header">
+                        <h3 class="plan-name">Weekly Plan</h3>
+                        <p class="plan-desc">For busy professionals & families</p>
+                    </div>
+                    <div class="pricing-amount">
+                        <span class="currency">KES</span>
+                        <span class="amount">2,500</span>
+                        <span class="period">/week</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Up to 10 kg/week
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Priority Pickup Slots
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            24-Hour Express Option
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Dedicated Account Manager
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            20% Off Dry Cleaning
+                        </li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary">Start Weekly Plan</a>
+                </div>
+
+                <div class="pricing-card reveal-up" data-delay="3">
+                    <div class="pricing-glow"></div>
+                    <div class="pricing-header">
+                        <h3 class="plan-name">Business</h3>
+                        <p class="plan-desc">For hotels, salons & businesses</p>
+                    </div>
+                    <div class="pricing-amount">
+                        <span class="amount">Custom</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Unlimited Volume
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Same-Day Service
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Branded Packaging Options
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Monthly Invoicing
+                        </li>
+                    </ul>
+                    <a href="#contact" class="btn btn-secondary">Contact Sales</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag reveal-up">What People Say</span>
+                <h2 class="section-title reveal-up" data-delay="1">
+                    Loved by <span class="gradient-text">Thousands</span>
+                </h2>
+            </div>
+
+            <div class="testimonials-slider" id="testimonialSlider">
+                <div class="testimonial-track">
+                    <div class="testimonial-card reveal-up" data-delay="1">
+                        <div class="testimonial-content">
+                            <div class="testimonial-rating">★★★★★</div>
+                            <blockquote>
+                                "Shazz has literally changed my life. I used to spend Sundays doing laundry — now I
+                                spend them living. The quality is impeccable."
+                            </blockquote>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">SE</div>
+                            <div class="author-info">
+                                <span class="author-name">Sarah E.</span>
+                                <span class="author-title">Marketing Director</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card reveal-up" data-delay="2">
+                        <div class="testimonial-content">
+                            <div class="testimonial-rating">★★★★★</div>
+                            <blockquote>
+                                "As a hotel manager, reliable laundry is crucial. Shazz handles our linens with care and
+                                always delivers on time. Highly recommend for any business!"
+                            </blockquote>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">MK</div>
+                            <div class="author-info">
+                                <span class="author-name">Michael K.</span>
+                                <span class="author-title">Hotel Manager</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card reveal-up" data-delay="3">
+                        <div class="testimonial-content">
+                            <div class="testimonial-rating">★★★★★</div>
+                            <blockquote>
+                                "Finally, a laundry service that gets it right! My clothes come back smelling amazing
+                                and perfectly folded. Worth every penny."
+                            </blockquote>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">JL</div>
+                            <div class="author-info">
+                                <span class="author-name">Jessica L.</span>
+                                <span class="author-title">Software Engineer</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta" id="contact">
+        <div class="container">
+            <div class="cta-card reveal-scale">
+                <div class="cta-glow"></div>
+                <div class="cta-content">
+                    <h2 class="cta-title">Ready to Reclaim Your Weekends?</h2>
+                    <p class="cta-subtitle">Schedule your first pickup today and get 20% off your first order.</p>
+                    <form class="cta-form" id="bookingForm">
+                        <div class="form-group">
+                            <input type="text" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" placeholder="Email Address" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" name="phone" placeholder="Phone Number" required>
+                        </div>
+                        <div class="form-group">
+                            <select name="service" required>
+                                <option value="" disabled selected>Select Service</option>
+                                <option value="wash-fold">Wash & Fold</option>
+                                <option value="dry-cleaning">Dry Cleaning</option>
+                                <option value="bedding">Bedding & Linens</option>
+                                <option value="all">Full Service</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <span>Schedule Free Pickup</span>
+                            <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg>
+                        </button>
+                    </form>
+                    <p class="cta-note">🔒 Your info is secure. We never spam.</p>
+                </div>
+                <div class="cta-visual">
+                    <div class="cta-blob"></div>
+                    <div class="cta-mockup">
+                        <div class="mockup-screen">
+                            <div class="mockup-notification">
+                                <span class="notif-icon">✓</span>
+                                <div class="notif-content">
+                                    <span class="notif-title">Pickup Confirmed!</span>
+                                    <span class="notif-text">Tomorrow, 10:00 AM</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-icon">◉</span>
+                        <span class="logo-text">SHAZZ</span>
+                    </a>
+                    <p class="footer-tagline">Premium laundry care, delivered to your door.</p>
+                    <div class="footer-contact">
+                        <p><strong>Phone:</strong> +254 712 345 678</p>
+                        <p><strong>Email:</strong> info@shazzlaundry.co.ke</p>
+                        <p><strong>Location:</strong> Machakos Town, Kenya</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://www.sharon.com" target="_blank" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" />
+                                <circle cx="12" cy="12" r="4" />
+                                <circle cx="18" cy="6" r="1" fill="currentColor" />
+                            </svg>
+                        </a>
+                        <a href="https://www.sharon.com" target="_blank" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Wash & Fold</a></li>
+                        <li><a href="#services">Dry Cleaning</a></li>
+                        <li><a href="#services">Bedding & Linens</a></li>
+                        <li><a href="#pricing">Business Plans</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#about">About Shazz Laundry</a></li>
+                        <li><a href="#careers">Join Our Team</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Support</h4>
+                    <ul class="footer-support-list">
+                        <li><a href="tel:+254712345678">Call: +254 712 345 678</a></li>
+                        <li><a href="mailto:info@shazzlaundry.co.ke">Email Us</a></li>
+                        <li><a href="#contact">Book a Pickup</a></li>
+                        <li class="footer-faq-item">
+                            <details>
+                                <summary>How does pickup work? <span class="chevron">▾</span></summary>
+                                <p>Schedule online; our driver arrives at your location with a laundry bag.</p>
+                            </details>
+                        </li>
+                        <li class="footer-faq-item">
+                            <details>
+                                <summary>Turnaround time? <span class="chevron">▾</span></summary>
+                                <p>Standard service is 48 hours. We also offer 24-hour express options.</p>
+                            </details>
+                        </li>
+                        <li class="footer-faq-item">
+                            <details>
+                                <summary>Delicate items? <span class="chevron">▾</span></summary>
+                                <p>We specialize in dry cleaning and delicate fabric care for all items.</p>
+                            </details>
+                        </li>
+                        <li class="footer-faq-item">
+                            <details>
+                                <summary>Service areas? <span class="chevron">▾</span></summary>
+                                <p>We serve Machakos and surrounding areas. Contact us for specifics.</p>
+                            </details>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Shazz Laundry. All rights reserved.</p>
+                <p class="footer-love">Made with ❤️ for fresh clothes everywhere</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
